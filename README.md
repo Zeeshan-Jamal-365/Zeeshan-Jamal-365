@@ -10,7 +10,7 @@ I am a postgraduate in **Data Analytics from Dublin Business School (First Class
 
 My work focuses on transforming raw data into meaningful insights through **data analysis, machine learning, and visualization**. I have implemented **transformer-based NLP models such as BERT, FinBERT, and RoBERTa** for financial news sentiment analysis, applying structured preprocessing, model evaluation, and statistical testing.
 
-I also build **data pipelines and data warehouse solutions**, using SQL Server tools such as SSMS, SSIS, and SSRS, and connect analytical outputs to **Tableau dashboards** for insight generation.
+I also build **data pipelines and data warehouse solutions**, using SQL Server tools such as SSMS, SSIS, and SSRS, and connect analytical outputs to **Tableau and Power BI dashboards** for insight generation.
 
 Alongside my technical work, I currently work as a **Night Porter and Receptionist in Dublin**, managing overnight hotel operations including guest check-in and check-out, payment verification, reservation handling, financial balance checks, and shift reporting across multiple properties.
 
